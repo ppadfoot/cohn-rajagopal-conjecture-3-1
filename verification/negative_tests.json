@@ -1,0 +1,24 @@
+{
+  "scope": "Three corrupted fixtures; not adversarial completeness.",
+  "status": "PASS",
+  "tests": [
+    {
+      "exit_code": 1,
+      "expected_error": "certificate polynomial identity failed",
+      "mutation": "coefficient_plus_one",
+      "status": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "exit_code": 1,
+      "expected_error": "certificate data invalid",
+      "mutation": "nonpositive_coefficient",
+      "status": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "exit_code": 1,
+      "expected_error": "printed certificate table differs from data",
+      "mutation": "printed_table_plus_one",
+      "status": "REJECTED_AS_EXPECTED"
+    }
+  ]
+}

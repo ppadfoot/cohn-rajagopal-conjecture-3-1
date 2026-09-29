@@ -1,0 +1,34 @@
+{
+  "owner": "ppadfoot",
+  "repository": "cohn-rajagopal-conjecture-3-1",
+  "repository_url": "https://github.com/ppadfoot/cohn-rajagopal-conjecture-3-1",
+  "site_url": "https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/",
+  "version": "1.0.0",
+  "release_tag": "v1.0.0",
+  "title": "Six-dimensional extensions of the Q5 and R5 kissing configurations",
+  "authors": [
+    {
+      "given-names": "Timofei",
+      "family-names": "Iuzhakov"
+    },
+    {
+      "given-names": "Dmitry",
+      "family-names": "Vetrov"
+    }
+  ],
+  "manuscript_date": "2026-09-29",
+  "arxiv_id": null,
+  "description": "Proof of Cohn and Rajagopal's Conjecture 3.1: six-dimensional kissing configurations containing Q5 or R5 have at most 70 points. Manuscript and exact verification.",
+  "topics": [
+    "sphere-packing",
+    "kissing-number",
+    "spherical-codes",
+    "discrete-geometry",
+    "metric-geometry",
+    "cohn-rajagopal",
+    "conjecture-3-1",
+    "mathematics",
+    "preprint",
+    "exact-arithmetic"
+  ]
+}

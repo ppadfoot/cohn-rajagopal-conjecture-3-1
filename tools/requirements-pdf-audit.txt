@@ -1,0 +1,2 @@
+# Optional PDF table inspection only. Core verification is standard-library-only.
+PyMuPDF==1.26.7

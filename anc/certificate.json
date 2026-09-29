@@ -1,0 +1,339 @@
+{
+  "source": "Six-dimensional extensions of the Q5 and R5 kissing configurations, equations (3.9)-(3.10) and Table 1; paper/Conj31.pdf",
+  "forms_constant_then_y1_to_y5": [
+    [
+      "0",
+      "1",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "-1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "1",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "-1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "-1"
+    ],
+    [
+      "0",
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "-1"
+    ]
+  ],
+  "terms": [
+    {
+      "indices": [
+        1,
+        2
+      ],
+      "coefficient": 77
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "coefficient": 84
+    },
+    {
+      "indices": [
+        1,
+        6
+      ],
+      "coefficient": 56
+    },
+    {
+      "indices": [
+        1,
+        7
+      ],
+      "coefficient": 56
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "coefficient": 77
+    },
+    {
+      "indices": [
+        2,
+        6
+      ],
+      "coefficient": 154
+    },
+    {
+      "indices": [
+        2,
+        7
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        3,
+        6
+      ],
+      "coefficient": 112
+    },
+    {
+      "indices": [
+        3,
+        8
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "coefficient": 30
+    },
+    {
+      "indices": [
+        4,
+        9
+      ],
+      "coefficient": 28
+    },
+    {
+      "indices": [
+        5,
+        8
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        1,
+        2,
+        8
+      ],
+      "coefficient": 28
+    },
+    {
+      "indices": [
+        1,
+        2,
+        9
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        1,
+        3,
+        8
+      ],
+      "coefficient": 42
+    },
+    {
+      "indices": [
+        1,
+        4,
+        5
+      ],
+      "coefficient": 30
+    },
+    {
+      "indices": [
+        1,
+        4,
+        7
+      ],
+      "coefficient": 4
+    },
+    {
+      "indices": [
+        1,
+        4,
+        8
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        1,
+        4,
+        9
+      ],
+      "coefficient": 42
+    },
+    {
+      "indices": [
+        1,
+        5,
+        8
+      ],
+      "coefficient": 56
+    },
+    {
+      "indices": [
+        2,
+        3,
+        9
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        2,
+        4,
+        5
+      ],
+      "coefficient": 20
+    },
+    {
+      "indices": [
+        2,
+        4,
+        7
+      ],
+      "coefficient": 2
+    },
+    {
+      "indices": [
+        2,
+        5,
+        9
+      ],
+      "coefficient": 28
+    },
+    {
+      "indices": [
+        2,
+        7,
+        8
+      ],
+      "coefficient": 56
+    },
+    {
+      "indices": [
+        3,
+        4,
+        5
+      ],
+      "coefficient": 10
+    },
+    {
+      "indices": [
+        3,
+        4,
+        9
+      ],
+      "coefficient": 14
+    },
+    {
+      "indices": [
+        3,
+        7,
+        8
+      ],
+      "coefficient": 42
+    },
+    {
+      "indices": [
+        4,
+        5,
+        8
+      ],
+      "coefficient": 20
+    },
+    {
+      "indices": [
+        4,
+        6,
+        7
+      ],
+      "coefficient": 18
+    },
+    {
+      "indices": [
+        4,
+        7,
+        8
+      ],
+      "coefficient": 30
+    },
+    {
+      "indices": [
+        4,
+        7,
+        9
+      ],
+      "coefficient": 20
+    },
+    {
+      "indices": [
+        5,
+        7,
+        8
+      ],
+      "coefficient": 28
+    },
+    {
+      "indices": [
+        5,
+        8,
+        9
+      ],
+      "coefficient": 28
+    }
+  ]
+}

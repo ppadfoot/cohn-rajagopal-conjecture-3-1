@@ -1,0 +1,70 @@
+{
+  "R_chamber": {
+    "active_bases": 126,
+    "outer_vertices": 5,
+    "vertices": 22
+  },
+  "arithmetic": "fractions.Fraction; no floating point; standard library",
+  "certificate": {
+    "coefficient_mutation_rejected": true,
+    "cubic_terms": 22,
+    "expanded_nonzero_terms": 6,
+    "identity": "140 - 112*(y1^2+y2^2+y3^2+y4^2+y5^2)",
+    "positive_terms": 34,
+    "printed_table": "all 34 printed entries match",
+    "quadratic_terms": 12
+  },
+  "cross_equality_pairs_per_shell": 10,
+  "cross_pair_checks": 512,
+  "demicube": {
+    "moments_through_degree_3": "PASS",
+    "points": 16,
+    "positive_neighbors": 10
+  },
+  "polar_inequalities": 2560,
+  "positive_control_pair_checks": [
+    2556,
+    2556
+  ],
+  "rational_projection_spot_checks": 121,
+  "scope": "Finite algebra and coordinates; not a formal proof of the continuous theorem.",
+  "shell_pair_checks": 3120,
+  "shell_profiles_unit_sphere": {
+    "D5": {
+      "-1": 20,
+      "-1/2": 240,
+      "0": 280,
+      "1/2": 240
+    },
+    "L5": {
+      "-1": 12,
+      "-1/2": 192,
+      "-1/4": 32,
+      "-3/4": 32,
+      "0": 272,
+      "1/2": 240
+    },
+    "Q5": {
+      "-1": 10,
+      "-1/2": 180,
+      "-3/10": 60,
+      "-4/5": 30,
+      "0": 250,
+      "1/2": 240,
+      "1/5": 10
+    },
+    "R5": {
+      "-1": 6,
+      "-1/2": 144,
+      "-1/4": 28,
+      "-3/10": 60,
+      "-3/4": 20,
+      "-4/5": 30,
+      "0": 242,
+      "1/2": 240,
+      "1/5": 10
+    }
+  },
+  "status": "PASS",
+  "tensor_pair_tests": 225
+}

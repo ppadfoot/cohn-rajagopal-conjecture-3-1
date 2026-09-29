@@ -1,0 +1,11 @@
+{
+  "python_version": "3.13.5",
+  "core_dependencies": "Python standard library only",
+  "optional_pdf_audit_pymupdf_version": "1.26.7",
+  "verifier_code_unchanged_from_supplied_supplement": true,
+  "certificate_numeric_data_unchanged": true,
+  "paper_sha256": "ffa89103427a126535e5ec4419efba3aed960242adc44c6bca613e0475d4b6c8",
+  "cff_yaml_parse": "PASS",
+  "publication_actions_performed": false,
+  "note": "Environment record for local preparation, not a publication timestamp."
+}

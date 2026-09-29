@@ -1,0 +1,12 @@
+{
+  "all_positive": true,
+  "arithmetic": "fractions.Fraction",
+  "authors_metadata": "Timofei Iuzhakov; Dmitry Vetrov",
+  "pages": 9,
+  "pdf": "paper/Conj31.pdf",
+  "pdf_sha256": "ffa89103427a126535e5ec4419efba3aed960242adc44c6bca613e0475d4b6c8",
+  "polynomial": "140 - 112*(y1^2+y2^2+y3^2+y4^2+y5^2)",
+  "printed_coefficients": 34,
+  "scope": "Coefficients from the PDF text layer; affine forms from certificate.json. Not a formal proof.",
+  "status": "PASS"
+}

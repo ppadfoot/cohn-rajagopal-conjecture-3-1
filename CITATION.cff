@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript using the preferred citation below. The printed manuscript date is not the GitHub publication timestamp."
+title: "Six-dimensional extensions of the Q5 and R5 kissing configurations: manuscript and verification supplement"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Iuzhakov"
+    given-names: "Timofei"
+  - family-names: "Vetrov"
+    given-names: "Dmitry"
+repository-code: "https://github.com/ppadfoot/cohn-rajagopal-conjecture-3-1"
+url: "https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/"
+keywords:
+  - "Cohn and Rajagopal"
+  - "Conjecture 3.1"
+  - "six-dimensional kissing configurations"
+  - "Q5"
+  - "R5"
+  - "spherical codes"
+  - "bound 70"
+preferred-citation:
+  type: unpublished
+  title: "Six-dimensional extensions of the Q5 and R5 kissing configurations"
+  authors:
+    - family-names: "Iuzhakov"
+      given-names: "Timofei"
+    - family-names: "Vetrov"
+      given-names: "Dmitry"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/ppadfoot/cohn-rajagopal-conjecture-3-1/releases/tag/v1.0.0"
+  notes: "Manuscript dated 29 September 2026; repository version v1.0.0. Proves and strengthens Conjecture 3.1 of Cohn and Rajagopal. Public disclosure time is the GitHub release publication time."

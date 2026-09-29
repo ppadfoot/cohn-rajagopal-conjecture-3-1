@@ -1,0 +1,1388 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six-dimensional extensions of the Q5 and R5 kissing configurations | Full text</title>
+<meta name="description" content="Proof of Cohn and Rajagopal's Conjecture 3.1 by Timofei Iuzhakov and Dmitry Vetrov. Six-dimensional kissing configurations containing Q5 or R5 have at most 70 points. Full manuscript and exact verification.">
+<meta name="robots" content="index,follow">
+<meta name="citation_title" content="Six-dimensional extensions of the Q5 and R5 kissing configurations">
+<meta name="citation_author" content="Timofei Iuzhakov"><meta name="citation_author" content="Dmitry Vetrov">
+<meta name="citation_date" content="2026"><meta name="citation_pdf_url" content="https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/paper/Conj31.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:type" content="article"><meta property="og:title" content="Six-dimensional extensions of the Q5 and R5 kissing configurations">
+<meta property="og:description" content="A proof of Cohn and Rajagopal's Conjecture 3.1. Timofei Iuzhakov and Dmitry Vetrov. Upper bound: 70 points.">
+<meta property="og:url" content="https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/paper/reading.html"><link rel="canonical" href="https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/paper/reading.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Six-dimensional extensions of the Q5 and R5 kissing configurations", "name": "Six-dimensional extensions of the Q5 and R5 kissing configurations", "author": [{"@type": "Person", "givenName": "Timofei", "familyName": "Iuzhakov", "name": "Timofei Iuzhakov"}, {"@type": "Person", "givenName": "Dmitry", "familyName": "Vetrov", "name": "Dmitry Vetrov"}], "abstract": "We prove that a kissing configuration in R6 containing an isometric copy of either Q5 or R5, two 40-point kissing configurations in R5, has at most 70 points. This proves and strengthens Conjecture 3.1 of Cohn and Rajagopal, which excludes such configurations with 72 or more points. The additional points are not assumed to lie at prescribed or equal heights. The proof combines a sharp bound for the norms of points of the polar polytope of Q5 and R5 with the classical linear programming bound for spherical codes in S4 with maximal inner product 1/5. If an open half-space contains 16 additional points, the equality case of this bound forces their heights to coincide and their projections to be outermost points of the polar polytope; an explicit analysis of those points rules this out. For R5, the polar bound follows from a positive polynomial identity with integer coefficients.", "inLanguage": "en", "creativeWorkStatus": "Preprint", "url": "https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/", "encoding": {"@type": "MediaObject", "contentUrl": "https://ppadfoot.github.io/cohn-rajagopal-conjecture-3-1/paper/Conj31.pdf", "encodingFormat": "application/pdf"}, "keywords": "Cohn and Rajagopal; Conjecture 3.1; Q5; R5; six-dimensional kissing configurations; spherical codes; bound 70", "citation": "https://doi.org/10.1007/s00454-026-00841-x", "version": "1.0.0"}</script>
+</head><body>
+<a class="skip" href="#main">Skip to the paper</a>
+
+<div class="topbar"><div class="wrap"><a class="brand" href="../index.html">IUZHAKOV · VETROV</a><span>Full-text reading edition</span><a href="Conj31.pdf">Reference PDF ↗</a></div></div>
+<main id="main" class="reading"><header><p class="eyebrow">Conjecture 3.1 · Complete manuscript</p><h1>Six-dimensional extensions of the Q<sub>5</sub> and R<sub>5</sub> kissing configurations</h1><p class="authors">Timofei Iuzhakov and Dmitry Vetrov</p><p class="meta">Manuscript dated 29 September 2026 · Repository version v1.0.0</p></header>
+<p class="note">This is a searchable reading transcription. The <a href="Conj31.pdf">nine-page PDF</a> is authoritative. All six sections, eight numbered statements including Remark 6.2, 34 equation numbers and the complete certificate table are retained. This page is not the original TeX source.</p>
+<nav class="reading-nav" aria-label="Paper sections"><a href="#sec:intro">1. Introduction</a><a href="#sec:coordinates">2. Coordinates</a><a href="#sec:polar">3. Polar bound</a><a href="#sec:hemisphere">4. Half-space bound</a><a href="#sec:exclude">5. Equality</a><a href="#sec:stability">6. Stability</a><a href="#references">References</a></nav>
+<article class="paper-body"><h2 id="abstract">Abstract</h2>
+<p>We prove that a kissing configuration in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>
+containing an isometric copy of either
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>,
+two
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math>-point
+kissing configurations in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>,
+has at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>70</mn><annotation encoding="application/x-tex">70</annotation></semantics></math>
+points. This proves and strengthens Conjecture 3.1 of Cohn and
+Rajagopal, which excludes such configurations with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>72</mn><annotation encoding="application/x-tex">72</annotation></semantics></math>
+or more points. The additional points are not assumed to lie at
+prescribed or equal heights. The proof combines a sharp bound for the
+norms of points of the polar polytope of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+with the classical linear programming bound for spherical codes in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>𝕊</mi><mn>4</mn></msup><annotation encoding="application/x-tex">\mathbb S^4</annotation></semantics></math>
+with maximal inner product
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math>.
+If an open half-space contains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+additional points, the equality case of this bound forces their heights
+to coincide and their projections to be outermost points of the polar
+polytope; an explicit analysis of those points rules this out. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>,
+the polar bound follows from a positive polynomial identity with integer
+coefficients.</p>
+<h2 id="sec:intro">1. Introduction</h2>
+<p>A <em>kissing configuration</em> in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mi>d</mi></msup><annotation encoding="application/x-tex">\mathbb R^d</annotation></semantics></math>
+is a finite set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+satisfying <span class="display-equation"><span id="eq:kissing"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>z</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>=</mo><mn>2</mn><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo>∈</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">⟨</mo><mi>z</mi><mo>,</mo><mi>z</mi><mi>′</mi><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mn>1</mn><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>z</mi><mo>,</mo><mi>z</mi><mi>′</mi><mo>∈</mo><mi>Z</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>z</mi><mo>≠</mo><mi>z</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \lVert z\rVert^2=2\quad(z\in Z),\qquad
+ \langle z,z&#39;\rangle\leq 1\quad(z,z&#39;\in Z,\ z\ne z&#39;).</annotation></semantics></math><span
+class="eq-number">(1.1)</span></span> Thus distinct points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+are at distance at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt2</annotation></semantics></math>
+from each other, i.e., they subtend an angle of at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">\pi/3</annotation></semantics></math>
+at the origin. We use this normalization throughout, except where we
+explicitly project to the unit sphere.</p>
+<p>For a long time the only known
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math>-point
+kissing configurations in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>
+were the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>5</mn></msub><annotation encoding="application/x-tex">D_5</annotation></semantics></math>
+root system and a configuration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mn>5</mn></msub><annotation encoding="application/x-tex">L_5</annotation></semantics></math>
+found by Leech <span class="citation"><a href="#ref-4">[4]</a></span>.
+Szöllősi <span class="citation"><a href="#ref-6">[6]</a></span> found a
+third one, which he denoted by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>,
+and Cohn and Rajagopal <span class="citation"><a href="#ref-2">[2,
+Section 2]</a></span> constructed a fourth one,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>.
+Both
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>5</mn></msub><annotation encoding="application/x-tex">D_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mn>5</mn></msub><annotation encoding="application/x-tex">L_5</annotation></semantics></math>
+are cross sections of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>72</mn><annotation encoding="application/x-tex">72</annotation></semantics></math>-point
+kissing configurations in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>,
+obtained by adding two layers of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+points placed over deep holes <span class="citation"><a
+href="#ref-2">[2, Section 3]</a></span>. Cohn and Rajagopal observed
+that each of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+also has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>32</mn><annotation encoding="application/x-tex">32</annotation></semantics></math>
+deep holes, and they checked by a computer search that no
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+of them are compatible in the way this layered construction requires.
+This does not exclude extensions in which the additional points lie at
+other, possibly different, heights. They conjectured <span
+class="citation"><a href="#ref-2">[2, Conjecture 3.1]</a></span> that no
+six-dimensional kissing configuration with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+as a cross section contains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>72</mn><annotation encoding="application/x-tex">72</annotation></semantics></math>
+or more points.</p>
+<p>We prove this conjecture in the following stronger form. Explicit
+coordinates for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+are given in Section <a href="#sec:coordinates">2</a>.</p>
+<div id="thm:main" class="theorem">
+<p><strong>Theorem 1.1</strong>. <em>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>Q</mi><mn>5</mn></msub><mo>,</mo><msub><mi>R</mi><mn>5</mn></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\in\{Q_5,R_5\}</annotation></semantics></math>,
+and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>⊂</mo><msup><mi>ℝ</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">Z\subset\mathbb R^6</annotation></semantics></math>
+satisfy <a href="#eq:kissing">(1.1)</a>. If
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo><mo>⊆</mo><mi>Z</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}\subseteq Z,</annotation></semantics></math>
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>Z</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>70</mn></mrow><annotation encoding="application/x-tex">\lvert Z\rvert\leq70</annotation></semantics></math>.
+Moreover,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+has no other points on the hyperplane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ℝ</mi><mn>5</mn></msup><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\mathbb R^5\times\{0\}</annotation></semantics></math>,
+and each of the two open half-spaces bounded by this hyperplane contains
+at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>15</mn><annotation encoding="application/x-tex">15</annotation></semantics></math>
+points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>.</em></p>
+</div>
+<p>By Lemma <a href="#lem:center">2.1</a>, every isometric copy of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+on the sphere
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt><mspace width="0.167em"></mspace><msup><mi>𝕊</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt2\,\mathbb S^5</annotation></semantics></math>
+is an orthogonal image of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>.
+Thus Theorem <a href="#thm:main">1.1</a> proves Conjecture 3.1 of <span
+class="citation"><a href="#ref-2">[2]</a></span>. We do not know whether
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>70</mn><annotation encoding="application/x-tex">70</annotation></semantics></math>
+is attained (Remark <a href="#rem:attainment">6.2</a>).</p>
+<h3 class="unnumbered" id="outline-of-the-proof">Outline of the
+proof</h3>
+<p>Write an additional point of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><msup><mi>ℝ</mi><mn>5</mn></msup><mo>×</mo><mi>ℝ</mi></mrow><annotation encoding="application/x-tex">(y,h)\in\mathbb R^5\times\mathbb R</annotation></semantics></math>.
+The inequalities
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>y</mi><mo>,</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\langle y,k\rangle\leq1</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">k\in K</annotation></semantics></math>
+mean that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+lies in the polar polytope
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>K</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>5</mn></msup><mo>:</mo><mo stretchy="false" form="prefix">⟨</mo><mi>y</mi><mo>,</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> for every </mtext><mspace width="0.333em"></mspace></mrow><mi>k</mi><mo>∈</mo><mi>K</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">P_K=\{y\in\mathbb R^5:\langle y,k\rangle\leq1\text{ for every }k\in K\}.</annotation></semantics></math>
+We first show that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>≤</mo><mn>5</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">\lVert y\rVert^2\leq5/4</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>K</mi></msub><annotation encoding="application/x-tex">P_K</annotation></semantics></math>
+and determine all points where equality holds (Proposition <a
+href="#prop:polar">3.1</a>). Consequently,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>h</mi><mo stretchy="false" form="postfix">|</mo><mo>≥</mo><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\lvert h\rvert\geq\sqrt3/2</annotation></semantics></math>.</p>
+<p>Apart from the pole case, which allows only one point in the
+half-space, we first project
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(y,h)</annotation></semantics></math>
+orthogonally onto
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>
+and then normalize
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><mo stretchy="false" form="postfix">∥</mo><mo>∈</mo><msup><mi>𝕊</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">y/\lVert y\rVert\in\mathbb S^4</annotation></semantics></math>.
+The resulting spherical code has maximal inner product at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math>.
+Applying the Delsarte–Goethals–Seidel linear programming method <span
+class="citation"><a href="#ref-3">[3]</a></span> gives at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+points; a code attaining
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+is listed in <span class="citation"><a href="#ref-1">[1,
+Table 1]</a></span>. We include the short proof, since we need the
+equality conditions. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+lie above the hyperplane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ℝ</mi><mn>5</mn></msup><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\mathbb R^5\times\{0\}</annotation></semantics></math>,
+then all of them have height
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt3/2</annotation></semantics></math>,
+their projections
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+are outermost points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>K</mi></msub><annotation encoding="application/x-tex">P_K</annotation></semantics></math>
+and sum to zero, and the pairwise inner products of the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+take only two values. The outermost points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>K</mi></msub><annotation encoding="application/x-tex">P_K</annotation></semantics></math>
+split into two sets of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+points that are almost incompatible with each other (Lemma <a
+href="#lem:cross">5.1</a>), and this contradicts the equality
+conditions. The points below the hyperplane are treated in the same way.
+We do not need a classification of the codes attaining the bound.</p>
+<h2 id="sec:coordinates">2. Coordinates and normalization</h2>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>e</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>e</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">e_1,\ldots,e_5</annotation></semantics></math>
+be the standard basis of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>,
+write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>m</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">[m]=\{1,\ldots,m\}</annotation></semantics></math>,
+and put <span class="display-equation"><span id="eq:reflection"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>𝟏</mn><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">⟨</mo><mi>y</mi><mo>,</mo><mn>𝟏</mn><mo stretchy="false" form="postfix">⟩</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>y</mi><mo>−</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>𝟏</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \mathbf 1=(1,1,1,1,1),\qquad s(y)=\langle y,\mathbf 1\rangle,\qquad
+ \rho(y)=y-\frac25s(y)\mathbf 1.</annotation></semantics></math><span
+class="eq-number">(2.1)</span></span> The map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>
+is the orthogonal reflection in the hyperplane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math>.
+Define <span class="display-equation"><span id="eq:B"
+class="eq-anchor"></span><span id="eq:CQ" class="eq-anchor"></span><span
+id="eq:CR"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>B</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><msub><mi>e</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mi>j</mi></msub><mo>:</mo><mn>1</mn><mo>≤</mo><mi>i</mi><mo>&lt;</mo><mi>j</mi><mo>≤</mo><mn>5</mn><mo stretchy="false" form="postfix">}</mo><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>C</mi><mi>Q</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>e</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mi>j</mi></msub><mo>:</mo><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≠</mo><mi>j</mi><mo>≤</mo><mn>5</mn><mo stretchy="false" form="postfix">}</mo><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>C</mi><mi>R</mi></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>e</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mi>j</mi></msub><mo>:</mo><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≠</mo><mi>j</mi><mo>≤</mo><mn>4</mn><mo stretchy="false" form="postfix">}</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mspace width="1.0em"></mspace><mo>∪</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>e</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mn>5</mn></msub><mo>:</mo><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mn>4</mn><mo stretchy="false" form="postfix">}</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"></mtd><mtd columnalign="left" style="text-align: left"><mspace width="1.0em"></mspace><mo>∪</mo><mrow><mo stretchy="true" form="prefix">{</mo><msub><mi>e</mi><mi>i</mi></msub><mo>−</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>e</mi><mn>1</mn></msub><mo>+</mo><msub><mi>e</mi><mn>2</mn></msub><mo>+</mo><msub><mi>e</mi><mn>3</mn></msub><mo>+</mo><msub><mi>e</mi><mn>4</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><msub><mi>e</mi><mn>5</mn></msub><mo>:</mo><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mn>4</mn><mo stretchy="true" form="postfix">}</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+ B&amp;=\{-e_i-e_j:1\leq i&lt;j\leq5\},\\
+ C_Q&amp;=\{e_i-e_j:1\leq i\ne j\leq5\},\\
+ C_R&amp;=\{e_i-e_j:1\leq i\ne j\leq4\}\\
+ &amp;\quad\cup\{e_i-e_5:1\leq i\leq4\}\\
+ &amp;\quad\cup\left\{e_i-\frac12(e_1+e_2+e_3+e_4)+e_5:1\leq i\leq4\right\}.
+ 
+\end{aligned}</annotation></semantics></math><span
+class="eq-number">(2.2)–(2.4)</span></span> We use the coordinates <span
+class="display-equation"><span id="eq:configurations"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Q</mi><mn>5</mn></msub><mo>=</mo><mi>B</mi><mo>∪</mo><msub><mi>C</mi><mi>Q</mi></msub><mo>∪</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>R</mi><mn>5</mn></msub><mo>=</mo><mi>B</mi><mo>∪</mo><msub><mi>C</mi><mi>R</mi></msub><mo>∪</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ Q_5=B\cup C_Q\cup\rho(B),\qquad
+ R_5=B\cup C_R\cup\rho(B).</annotation></semantics></math><span
+class="eq-number">(2.5)</span></span> These are exactly the coordinates
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+given in <span class="citation"><a href="#ref-2">[2, Section 2,
+Table 2]</a></span>. In both cases the layer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+of coordinate sum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">-2</annotation></semantics></math>
+is kept and the layer of coordinate sum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>
+is replaced by the reflection
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho(B)</annotation></semantics></math>
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>.
+The middle layer, of coordinate sum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>,
+is the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mn>4</mn></msub><annotation encoding="application/x-tex">A_4</annotation></semantics></math>
+root system
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>Q</mi></msub><annotation encoding="application/x-tex">C_Q</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>,
+as in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>5</mn></msub><annotation encoding="application/x-tex">D_5</annotation></semantics></math>,
+and the set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>R</mi></msub><annotation encoding="application/x-tex">C_R</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>,
+as in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>L</mi><mn>5</mn></msub><annotation encoding="application/x-tex">L_5</annotation></semantics></math>
+(see <span class="citation"><a href="#ref-2">[2, Section 2]</a></span>).
+The three layers have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>20</mn><annotation encoding="application/x-tex">20</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>
+points, respectively. All points have squared norm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>,
+and <a href="#eq:kissing">(1.1)</a> is checked directly.</p>
+<p>Both configurations are invariant under
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>.
+The configuration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+is invariant under all coordinate permutations, while
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+is invariant under permutations of the first four coordinates. The
+affine span of each configuration is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>:
+the differences between points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+span the hyperplane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s=0</annotation></semantics></math>,
+and the points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho(B)</annotation></semantics></math>
+do not lie in the affine hyperplane
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mi>−</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">s=-2</annotation></semantics></math>
+containing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>.</p>
+<div id="lem:center" class="lemma">
+<p><strong>Lemma 2.1</strong>. <em>If an isometric copy of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>Q</mi><mn>5</mn></msub><mo>,</mo><msub><mi>R</mi><mn>5</mn></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\in\{Q_5,R_5\}</annotation></semantics></math>
+lies on the sphere of radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt2</annotation></semantics></math>
+centered at the origin in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>,
+then an orthogonal transformation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>
+maps it to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>.</em></p>
+</div>
+<div class="proof">
+<p><em>Proof.</em> Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+affinely spans
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>,
+every distance-preserving map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>→</mo><msup><mi>ℝ</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">K\to\mathbb R^6</annotation></semantics></math>
+is the restriction of an affine map
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>↦</mo><mi>A</mi><mi>k</mi><mo>+</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">k\mapsto Ak+b</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>:</mo><msup><mi>ℝ</mi><mn>5</mn></msup><mo>→</mo><msup><mi>ℝ</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">A:\mathbb R^5\to\mathbb R^6</annotation></semantics></math>
+is a linear isometric embedding and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">b\in\mathbb R^6</annotation></semantics></math>.
+As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>A</mi><mi>k</mi><mo>+</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>=</mo><mn>2</mn><mo>=</mo><mo stretchy="false" form="prefix">∥</mo><mi>A</mi><mi>k</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\lVert Ak+b\rVert^2=2=\lVert Ak\rVert^2</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">k\in K</annotation></semantics></math>,
+we have
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo stretchy="false" form="prefix">⟨</mo><mi>A</mi><mi>k</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">⟩</mo><mo>+</mo><mo stretchy="false" form="prefix">∥</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>=</mo><mn>0</mn><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>∈</mo><mi>K</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">2\langle Ak,b\rangle+\lVert b\rVert^2=0\qquad(k\in K).</annotation></semantics></math>
+Subtracting two of these identities shows that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+is orthogonal to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>−</mo><mi>k</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A(k-k&#39;)</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>,</mo><mi>k</mi><mi>′</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">k,k&#39;\in K</annotation></semantics></math>.
+The vectors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mi>k</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">k-k&#39;</annotation></semantics></math>
+span
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>T</mi></msup><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">A^Tb=0</annotation></semantics></math>,
+and then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>b</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>=</mo><mi>−</mi><mn>2</mn><mo stretchy="false" form="prefix">⟨</mo><mi>k</mi><mo>,</mo><msup><mi>A</mi><mi>T</mi></msup><mi>b</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lVert b\rVert^2=-2\langle k,A^Tb\rangle=0</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b=0</annotation></semantics></math>.
+Extending
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+to an orthogonal transformation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">U(k,0)=Ak</annotation></semantics></math>,
+we see that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>U</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">U^{-1}</annotation></semantics></math>
+maps the copy to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>. ◻</p>
+</div>
+<h2 id="sec:polar">3. The polar bound and its equality cases</h2>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>Q</mi><mn>5</mn></msub><mo>,</mo><msub><mi>R</mi><mn>5</mn></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\in\{Q_5,R_5\}</annotation></semantics></math>,
+define <span class="display-equation"><span id="eq:polar"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>K</mi></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>y</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>5</mn></msup><mo>:</mo><mo stretchy="false" form="prefix">⟨</mo><mi>y</mi><mo>,</mo><mi>k</mi><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> for every </mtext><mspace width="0.333em"></mspace></mrow><mi>k</mi><mo>∈</mo><mi>K</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ P_K=\{y\in\mathbb R^5:\langle y,k\rangle\leq1\text{ for every }k\in K\}.</annotation></semantics></math><span
+class="eq-number">(3.1)</span></span> For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>⊆</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">S\subseteq[5]</annotation></semantics></math>,
+put <span class="display-equation"><span id="eq:vS"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>S</mi></msub><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mn>2</mn></mfrac><mn>𝟏</mn><mo>+</mo><munder><mo>∑</mo><mrow><mi>i</mi><mo>∈</mo><mi>S</mi></mrow></munder><msub><mi>e</mi><mi>i</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>u</mi><mi>i</mi></msub><mo>=</mo><mi>−</mi><msub><mi>e</mi><mi>i</mi></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>e</mi><mn>5</mn></msub><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ v_S=-\frac12\mathbf 1+\sum_{i\in S}e_i,
+ \qquad u_i=-e_i+\frac12e_5\quad(i\in[4]).</annotation></semantics></math><span
+class="eq-number">(3.2)</span></span> Note that the set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><mo>∪</mo><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup></mrow><annotation encoding="application/x-tex">H_K^-\cup H_K^+</annotation></semantics></math>
+in the next proposition consists only of the vertices of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>K</mi></msub><annotation encoding="application/x-tex">P_K</annotation></semantics></math>
+of maximal norm;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>K</mi></msub><annotation encoding="application/x-tex">P_K</annotation></semantics></math>
+has other vertices as well.</p>
+<div id="prop:polar" class="proposition">
+<p><strong>Proposition 3.1</strong>. <em>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>Q</mi><mn>5</mn></msub><mo>,</mo><msub><mi>R</mi><mn>5</mn></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\in\{Q_5,R_5\}</annotation></semantics></math>,
+every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>∈</mo><msub><mi>P</mi><mi>K</mi></msub></mrow><annotation encoding="application/x-tex">y\in P_K</annotation></semantics></math>
+satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>≤</mo><mn>5</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">\lVert y\rVert^2\leq5/4</annotation></semantics></math>.
+Equality holds exactly on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><mo>∪</mo><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup></mrow><annotation encoding="application/x-tex">H_K^-\cup H_K^+</annotation></semantics></math>,
+where <span class="display-equation"><span id="eq:HQ"
+class="eq-anchor"></span><span id="eq:HR" class="eq-anchor"></span><span
+id="eq:Hplus"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msubsup><mi>H</mi><msub><mi>Q</mi><mn>5</mn></msub><mo>−</mo></msubsup></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>S</mi></msub><mo>:</mo><mi>S</mi><mo>⊆</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>S</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>2</mn><mo stretchy="false" form="postfix">}</mo><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msubsup><mi>H</mi><msub><mi>R</mi><mn>5</mn></msub><mo>−</mo></msubsup></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>S</mi></msub><mo>:</mo><mi>S</mi><mo>⊆</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>S</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>2</mn><mo stretchy="false" form="postfix">}</mo><mo>∪</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mrow><mo stretchy="false" form="prefix">{</mo><mn>5</mn><mo stretchy="false" form="postfix">}</mo></mrow></msub><mo stretchy="false" form="postfix">}</mo><mo>∪</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>u</mi><mi>i</mi></msub><mo>:</mo><mi>i</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="false" form="postfix">}</mo><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+ H_{Q_5}^-&amp;=\{v_S:S\subseteq[5],\ \lvert S\rvert\leq2\},\\
+ H_{R_5}^-&amp;=\{v_S:S\subseteq[4],\ \lvert S\rvert\leq2\}
+       \cup\{v_{\{5\}}\}\cup\{u_i:i\in[4]\},\\
+ H_K^+&amp;=\rho(H_K^-).
+\end{aligned}</annotation></semantics></math><span
+class="eq-number">(3.3)–(3.5)</span></span> Each of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><annotation encoding="application/x-tex">H_K^-</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup><annotation encoding="application/x-tex">H_K^+</annotation></semantics></math>
+has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+points. The coordinate sum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+is negative on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><annotation encoding="application/x-tex">H_K^-</annotation></semantics></math>
+and positive on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup><annotation encoding="application/x-tex">H_K^+</annotation></semantics></math>.</em></p>
+</div>
+<h3 id="subsec:polarQ">3.1. The configuration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math></h3>
+<p>Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><msub><mi>Q</mi><mn>5</mn></msub></msub><annotation encoding="application/x-tex">P_{Q_5}</annotation></semantics></math>
+and the norm are invariant under
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>,
+it suffices to consider
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s(y)\leq0</annotation></semantics></math>.
+In this half-space the inequalities defining
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><msub><mi>Q</mi><mn>5</mn></msub></msub><annotation encoding="application/x-tex">P_{Q_5}</annotation></semantics></math>
+are equivalent to <span class="display-equation"><span
+id="eq:Qconstraints"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>+</mo><msub><mi>y</mi><mi>j</mi></msub><mo>≥</mo><mi>−</mi><mn>1</mn><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>≠</mo><mi>j</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><munder><mo>max</mo><mi>i</mi></munder><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><munder><mo>min</mo><mi>i</mi></munder><msub><mi>y</mi><mi>i</mi></msub><mo>≤</mo><mn>1</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ y_i+y_j\geq-1\quad(i\ne j),\qquad
+ \max_i y_i-\min_i y_i\leq1,\qquad s(y)\leq0.</annotation></semantics></math><span
+class="eq-number">(3.6)</span></span> Indeed, the first two sets of
+inequalities come from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>Q</mi></msub><annotation encoding="application/x-tex">C_Q</annotation></semantics></math>.
+For a point of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho(B)</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>y</mi><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><msub><mi>e</mi><mi>i</mi></msub><mo>−</mo><msub><mi>e</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mi>−</mi><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mi>y</mi><mi>j</mi></msub><mo>+</mo><mfrac><mn>4</mn><mn>5</mn></mfrac><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>−</mi><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mi>y</mi><mi>j</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">\langle y,\rho(-e_i-e_j)\rangle=-y_i-y_j+\frac45s(y)\leq-y_i-y_j,</annotation></semantics></math>
+so the corresponding inequality follows from those for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+on this half-space.</p>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><msub><mo>min</mo><mi>i</mi></msub><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">m=\min_i y_i</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">m\leq0</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>≥</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">m\geq-1/2</annotation></semantics></math>,
+every coordinate lies in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>m</mi><mo>,</mo><mi>m</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[m,m+1]</annotation></semantics></math>,
+and hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(y_i-m)(y_i-m-1)\leq0</annotation></semantics></math>,
+that is,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>y</mi><mi>i</mi><mn>2</mn></msubsup><mo>≤</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>m</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">y_i^2\leq(2m+1)y_i-m(m+1).</annotation></semantics></math>
+Summing and using
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>m</mi><mo>+</mo><mn>1</mn><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2m+1\geq0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s(y)\leq0</annotation></semantics></math>,
+we obtain <span class="display-equation"><span id="eq:Qsecant"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>≤</mo><mi>−</mi><mn>5</mn><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \lVert y\rVert^2\leq-5m(m+1)\leq\frac54.</annotation></semantics></math><span
+class="eq-number">(3.7)</span></span> Equality requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">m=-1/2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">y_i\in\{-1/2,1/2\}</annotation></semantics></math>
+for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>.
+The condition
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">s(y)\leq0</annotation></semantics></math>
+then allows at most two positive coordinates.</p>
+<p>Now let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>&lt;</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">m&lt;-1/2</annotation></semantics></math>,
+and fix
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>i</mi><mn>0</mn></msub><annotation encoding="application/x-tex">i_0</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><msub><mi>i</mi><mn>0</mn></msub></msub><mo>=</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">y_{i_0}=m</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>≠</mo><msub><mi>i</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">j\ne i_0</annotation></semantics></math>
+the inequalities
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>j</mi></msub><mo>+</mo><mi>m</mi><mo>≥</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">y_j+m\geq-1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>j</mi></msub><mo>≤</mo><mi>m</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y_j\leq m+1</annotation></semantics></math>
+give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>j</mi></msub><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>−</mo><mi>m</mi><mo>,</mo><mn>1</mn><mo>+</mo><mi>m</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">y_j\in[-1-m,1+m]</annotation></semantics></math>.
+This interval is nonempty, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">b=1+m</annotation></semantics></math>
+belongs to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">[0,1/2)</annotation></semantics></math>.
+Consequently, <span class="display-equation"><span id="eq:Qstrict"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>≤</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>4</mn><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>−</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mi>b</mi><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \lVert y\rVert^2\leq(b-1)^2+4b^2
+ =\frac54-\left(\frac12-b\right)\left(5b+\frac12\right)&lt;\frac54.</annotation></semantics></math><span
+class="eq-number">(3.8)</span></span> The equality points in the
+half-space are therefore precisely those in <a href="#eq:HQ">(3.3)</a>,
+and they satisfy <a href="#eq:Qconstraints">(3.6)</a>. Their coordinate
+sums are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>S</mi><mo stretchy="false" form="postfix">|</mo><mo>−</mo><mn>5</mn><mi>/</mi><mn>2</mn><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lvert S\rvert-5/2&lt;0</annotation></semantics></math>,
+so reflection gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+further equality points, distinct from these. This proves Proposition <a
+href="#prop:polar">3.1</a> for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>.</p>
+<h3 id="subsec:polarR">3.2. A positive identity for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math></h3>
+<p>Using the symmetries of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>,
+we may assume that
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>≥</mo><msub><mi>y</mi><mn>2</mn></msub><mo>≥</mo><msub><mi>y</mi><mn>3</mn></msub><mo>≥</mo><msub><mi>y</mi><mn>4</mn></msub><mo>,</mo><mspace width="2.0em"></mspace><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">y_1\geq y_2\geq y_3\geq y_4,\qquad s(y)\leq0.</annotation></semantics></math>
+In this chamber define the affine functions <span
+class="display-equation"><span id="eq:forms"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>1</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><msub><mi>y</mi><mn>2</mn></msub><mo>,</mo></mtd><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>2</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>y</mi><mn>2</mn></msub><mo>−</mo><msub><mi>y</mi><mn>3</mn></msub><mo>,</mo></mtd><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>3</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>y</mi><mn>3</mn></msub><mo>−</mo><msub><mi>y</mi><mn>4</mn></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>4</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>y</mi><mn>3</mn></msub><mo>+</mo><msub><mi>y</mi><mn>4</mn></msub><mo>,</mo></mtd><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>5</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>+</mo><msub><mi>y</mi><mn>4</mn></msub><mo>+</mo><msub><mi>y</mi><mn>5</mn></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>6</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>y</mi><mn>1</mn></msub><mo>+</mo><msub><mi>y</mi><mn>4</mn></msub><mo>,</mo></mtd><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>7</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><msub><mi>y</mi><mn>1</mn></msub><mo>+</mo><msub><mi>y</mi><mn>5</mn></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>8</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mn>1</mn><mo>−</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>1</mn></msub><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>2</mn></msub><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>3</mn></msub><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>4</mn></msub><mo>−</mo><msub><mi>y</mi><mn>5</mn></msub><mo>,</mo></mtd><mtd columnalign="right" style="text-align: right"><msub><mo>ℓ</mo><mn>9</mn></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>−</mi><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{aligned}
+ \ell_1&amp;=y_1-y_2,&amp; \ell_2&amp;=y_2-y_3,&amp; \ell_3&amp;=y_3-y_4,\\
+ \ell_4&amp;=1+y_3+y_4,&amp; \ell_5&amp;=1+y_4+y_5,\\
+ \ell_6&amp;=1-y_1+y_4,&amp; \ell_7&amp;=1-y_1+y_5,\\
+ \ell_8&amp;=1-\tfrac12y_1+\tfrac12y_2+\tfrac12y_3+\tfrac12y_4-y_5,
+ &amp;\ell_9&amp;=-s(y).
+\end{aligned}</annotation></semantics></math><span
+class="eq-number">(3.9)</span></span> The part of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><msub><mi>R</mi><mn>5</mn></msub></msub><annotation encoding="application/x-tex">P_{R_5}</annotation></semantics></math>
+lying in the chamber is exactly the set where all nine functions are
+nonnegative. Indeed,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>1</mn></msub><mo>,</mo><msub><mo>ℓ</mo><mn>2</mn></msub><mo>,</mo><msub><mo>ℓ</mo><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">\ell_1,\ell_2,\ell_3</annotation></semantics></math>
+describe the ordering of the coordinates and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>9</mn></msub><annotation encoding="application/x-tex">\ell_9</annotation></semantics></math>
+the half-space. Among the pair sums
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>+</mo><msub><mi>y</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">y_i+y_j</annotation></semantics></math>
+occurring in the inequalities for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>,
+the smallest one with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>,</mo><mi>j</mi><mo>≤</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">i,j\leq4</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>3</mn></msub><mo>+</mo><msub><mi>y</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">y_3+y_4</annotation></semantics></math>,
+and the smallest one involving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>y</mi><mn>5</mn></msub><annotation encoding="application/x-tex">y_5</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>4</mn></msub><mo>+</mo><msub><mi>y</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">y_4+y_5</annotation></semantics></math>;
+this gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>4</mn></msub><annotation encoding="application/x-tex">\ell_4</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>5</mn></msub><annotation encoding="application/x-tex">\ell_5</annotation></semantics></math>.
+For the three types of points in <a href="#eq:CR">(2.4)</a>, the largest
+inner products with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
+are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><msub><mi>y</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">y_1-y_4</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><msub><mi>y</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">y_1-y_5</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>2</mn></msub><mo>−</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>3</mn></msub><mo>−</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><msub><mi>y</mi><mn>4</mn></msub><mo>+</mo><msub><mi>y</mi><mn>5</mn></msub></mrow><annotation encoding="application/x-tex">\tfrac12y_1-\tfrac12y_2-\tfrac12y_3-\tfrac12y_4+y_5</annotation></semantics></math>,
+respectively; this gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>6</mn></msub><annotation encoding="application/x-tex">\ell_6</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>7</mn></msub><annotation encoding="application/x-tex">\ell_7</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mo>ℓ</mo><mn>8</mn></msub><annotation encoding="application/x-tex">\ell_8</annotation></semantics></math>.
+As before, the inequalities coming from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho(B)</annotation></semantics></math>
+are redundant.</p>
+<p>The bound follows from the polynomial identity <span
+class="display-equation"><span id="eq:certificate"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>112</mn><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mo>−</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>5</mn></munderover><msubsup><mi>y</mi><mi>i</mi><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munder><mo>∑</mo><mi>I</mi></munder><msub><mi>c</mi><mi>I</mi></msub><munder><mo>∏</mo><mrow><mi>j</mi><mo>∈</mo><mi>I</mi></mrow></munder><msub><mo>ℓ</mo><mi>j</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ 112\left(\frac54-\sum_{i=1}^5y_i^2\right)
+   =\sum_I c_I\prod_{j\in I}\ell_j,</annotation></semantics></math><span
+class="eq-number">(3.10)</span></span> where the sum is over the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>34</mn><annotation encoding="application/x-tex">34</annotation></semantics></math>
+index sets
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+listed in Table <a href="#tab:certificate">1</a> (an entry such as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>128</mn><annotation encoding="application/x-tex">128</annotation></semantics></math>
+stands for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>8</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">I=\{1,2,8\}</annotation></semantics></math>)
+and all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>I</mi></msub><annotation encoding="application/x-tex">c_I</annotation></semantics></math>
+are positive integers. To verify <a href="#eq:certificate">(3.10)</a>,
+substitute <a href="#eq:forms">(3.9)</a> and expand the right-hand side:
+all cubic, mixed quadratic and linear terms cancel, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>140</mn><mo>−</mo><mn>112</mn><msub><mo>∑</mo><mi>i</mi></msub><msubsup><mi>y</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">140-112\sum_i y_i^2</annotation></semantics></math>
+remains. Since every factor on the right-hand side is nonnegative in the
+chamber, this proves the bound for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>.</p>
+<div id="tab:certificate">
+<table>
+<caption>Table 1. The coefficients
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>I</mi></msub><annotation encoding="application/x-tex">c_I</annotation></semantics></math>
+in <a href="#eq:certificate">(3.10)</a>.</caption>
+<thead>
+<tr class="header">
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>I</mi></msub><annotation encoding="application/x-tex">c_I</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>I</mi></msub><annotation encoding="application/x-tex">c_I</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math></th>
+<th
+style="text-align: right;"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>I</mi></msub><annotation encoding="application/x-tex">c_I</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">56</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">77</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">154</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">112</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">49</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">129</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">42</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">145</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">147</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">148</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">149</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">158</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">245</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">247</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">278</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">345</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">349</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">378</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">458</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">467</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">478</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">479</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">578</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">589</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">–</td>
+<td style="text-align: right;">–</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="subsec:equalityR">3.3. Equality for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math></h3>
+<p>If equality holds in <a href="#eq:certificate">(3.10)</a>, then every
+term on the right-hand side vanishes. The
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>12</mn><annotation encoding="application/x-tex">12</annotation></semantics></math>
+quadratic terms already determine all possibilities in the chamber.</p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>1</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_1&gt;0</annotation></semantics></math>,
+the terms indexed by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>,</mo><mn>13</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">12,13,16,17</annotation></semantics></math>
+force
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>2</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>3</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>6</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>7</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_2=\ell_3=\ell_6=\ell_7=0</annotation></semantics></math>.
+Hence
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><msub><mi>y</mi><mn>3</mn></msub><mo>=</mo><msub><mi>y</mi><mn>4</mn></msub><mo>=</mo><msub><mi>y</mi><mn>5</mn></msub><mo>=</mo><mi>a</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><mi>a</mi><mo>+</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">y_2=y_3=y_4=y_5=a,\qquad y_1=a+1.</annotation></semantics></math>
+The term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>45</mn><annotation encoding="application/x-tex">45</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>2</mn><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">(1+2a)^2=0</annotation></semantics></math>,
+and therefore
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">y=(1/2,-1/2,-1/2,-1/2,-1/2).</annotation></semantics></math>
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>1</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_1=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>2</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_2&gt;0</annotation></semantics></math>,
+the terms
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>23</mn><mo>,</mo><mn>26</mn><mo>,</mo><mn>27</mn></mrow><annotation encoding="application/x-tex">23,26,27</annotation></semantics></math>
+force
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>3</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>6</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>7</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_3=\ell_6=\ell_7=0</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><mi>b</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">y_1=y_2=b+1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>3</mn></msub><mo>=</mo><msub><mi>y</mi><mn>4</mn></msub><mo>=</mo><msub><mi>y</mi><mn>5</mn></msub><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">y_3=y_4=y_5=b</annotation></semantics></math>.
+Again the term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>45</mn><annotation encoding="application/x-tex">45</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">b=-1/2</annotation></semantics></math>,
+so
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">y=(1/2,1/2,-1/2,-1/2,-1/2).</annotation></semantics></math>
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>1</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_1=\ell_2=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>3</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_3&gt;0</annotation></semantics></math>,
+the terms
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>36</mn><mo>,</mo><mn>38</mn></mrow><annotation encoding="application/x-tex">36,38</annotation></semantics></math>
+give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>6</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>8</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_6=\ell_8=0</annotation></semantics></math>.
+It follows that
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>=</mo><msub><mi>y</mi><mn>2</mn></msub><mo>=</mo><msub><mi>y</mi><mn>3</mn></msub><mo>=</mo><mi>a</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>y</mi><mn>4</mn></msub><mo>=</mo><mi>a</mi><mo>−</mo><mn>1</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>y</mi><mn>5</mn></msub><mo>=</mo><mi>a</mi><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">y_1=y_2=y_3=a,\qquad y_4=a-1,\qquad y_5=a+1/2.</annotation></semantics></math>
+Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>4</mn></msub><mo>=</mo><mn>2</mn><mi>a</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_4=2a\geq0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>5</mn></msub><mo>=</mo><mn>2</mn><mi>a</mi><mo>+</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_5=2a+1/2&gt;0</annotation></semantics></math>,
+so the term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>45</mn><annotation encoding="application/x-tex">45</annotation></semantics></math>
+implies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a=0</annotation></semantics></math>,
+that is,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">y=(0,0,0,-1,1/2).</annotation></semantics></math>
+Finally, suppose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>1</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>2</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>3</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_1=\ell_2=\ell_3=0</annotation></semantics></math>,
+so that the first four coordinates are equal to some
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>4</mn></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_4&gt;0</annotation></semantics></math>,
+the terms
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>45</mn><mo>,</mo><mn>49</mn></mrow><annotation encoding="application/x-tex">45,49</annotation></semantics></math>
+give
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>5</mn></msub><mo>=</mo><msub><mo>ℓ</mo><mn>9</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_5=\ell_9=0</annotation></semantics></math>.
+These equations imply
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">a=1/3</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>5</mn></msub><mo>=</mo><mi>−</mi><mn>4</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">y_5=-4/3</annotation></semantics></math>,
+which contradicts
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>7</mn></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_7\geq0</annotation></semantics></math>.
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>ℓ</mo><mn>4</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell_4=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">a=-1/2</annotation></semantics></math>,
+and the term
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>58</mn><annotation encoding="application/x-tex">58</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>5</mn></msub><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">y_5\in\{-1/2,1/2\}</annotation></semantics></math>.</p>
+<p>We obtain five points in the chamber. All of them satisfy the nine
+inequalities and have squared norm
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">5/4</annotation></semantics></math>.
+Their orbits under permutations of the first four coordinates have sizes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">4,6,4,1,1</annotation></semantics></math>,
+respectively, and the union of these orbits is exactly <a
+href="#eq:HR">(3.4)</a>. All these points have negative coordinate sum,
+and applying
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>
+gives the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+points with positive coordinate sum. This completes the proof of
+Proposition <a href="#prop:polar">3.1</a>.</p>
+<h2 id="sec:hemisphere">4. A sharp bound for each half-space</h2>
+<p>The following lemma is an instance of the Delsarte–Goethals–Seidel
+linear programming method <span class="citation"><a
+href="#ref-3">[3]</a></span>; its bound is attained by a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>-point
+code listed in <span class="citation"><a href="#ref-1">[1,
+Table 1]</a></span>. We include the short proof because the equality
+conditions are used below.</p>
+<div id="lem:LP" class="lemma">
+<p><strong>Lemma 4.1</strong>. <em>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>N</mi></msub><mo>∈</mo><msup><mi>𝕊</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">x_1,\ldots,x_N\in\mathbb S^4</annotation></semantics></math>
+satisfy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\langle x_i,x_j\rangle\leq1/5</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≠</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i\ne j</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">N\leq16</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">N=16</annotation></semantics></math>,
+then <span class="display-equation"><span id="eq:LPequality"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>16</mn></munderover><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>3</mn><mi>/</mi><mn>5</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>5</mn><mo stretchy="false" form="postfix">}</mo><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>≠</mo><mi>j</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ \sum_{i=1}^{16}x_i=0,\qquad
+ \langle x_i,x_j\rangle\in\{-3/5,1/5\}\quad(i\ne j),</annotation></semantics></math><span
+class="eq-number">(4.1)</span></span> and for each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+there are exactly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>
+indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\langle x_i,x_j\rangle=1/5</annotation></semantics></math>.</em></p>
+</div>
+<div class="proof">
+<p><em>Proof.</em> Set <span class="display-equation"><span id="eq:f"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mfrac><mn>3</mn><mn>5</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>t</mi><mn>3</mn></msup><mo>+</mo><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mfrac><mn>3</mn><mn>25</mn></mfrac><mi>t</mi><mo>−</mo><mfrac><mn>9</mn><mn>125</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ f(t)=\left(t+\frac35\right)^2\left(t-\frac15\right)
+     =t^3+t^2+\frac3{25}t-\frac9{125}.</annotation></semantics></math><span
+class="eq-number">(4.2)</span></span> For a unit vector
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>∈</mo><msup><mi>ℝ</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">x\in\mathbb R^5</annotation></semantics></math>,
+define a matrix and a third-order tensor by <span
+class="display-equation"><span id="eq:Qmoment"
+class="eq-anchor"></span><span id="eq:Tmoment"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>x</mi><msup><mi>x</mi><mi>T</mi></msup><mo>−</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><msub><mi>I</mi><mn>5</mn></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi>T</mi><msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>a</mi><mi>b</mi><mi>c</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>x</mi><mi>a</mi></msub><msub><mi>x</mi><mi>b</mi></msub><msub><mi>x</mi><mi>c</mi></msub><mo>−</mo><mfrac><mn>1</mn><mn>7</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>a</mi></msub><msub><mi>δ</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>x</mi><mi>b</mi></msub><msub><mi>δ</mi><mrow><mi>a</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>x</mi><mi>c</mi></msub><msub><mi>δ</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mi>c</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+ Q(x)&amp;=xx^T-\frac15 I_5,\\
+ T(x)_{abc}&amp;=x_ax_bx_c-\frac17(x_a\delta_{bc}+x_b\delta_{ac}+x_c\delta_{ab})
+ \quad(a,b,c\in[5]).
+\end{aligned}</annotation></semantics></math><span
+class="eq-number">(4.3)–(4.4)</span></span> Here
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>
+is the Kronecker delta, and inner products of matrices and tensors are
+the sums of products of corresponding entries. For unit vectors
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">x,y</annotation></semantics></math>,
+a direct computation gives <span class="display-equation"><span
+id="eq:Qcontraction" class="eq-anchor"></span><span id="eq:Tcontraction"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mo stretchy="false" form="prefix">⟨</mo><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo>,</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">⟩</mo><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mo stretchy="false" form="prefix">⟨</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo>,</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">⟩</mo><mn>3</mn></msup><mo>−</mo><mfrac><mn>3</mn><mn>7</mn></mfrac><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">⟩</mo><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+ \langle Q(x),Q(y)\rangle&amp;=\langle x,y\rangle^2-\frac15,\\
+ \langle T(x),T(y)\rangle&amp;=\langle x,y\rangle^3-\frac37\langle x,y\rangle.
+\end{aligned}</annotation></semantics></math><span
+class="eq-number">(4.5)–(4.6)</span></span> For <a
+href="#eq:Tcontraction">(4.6)</a>, put
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>a</mi><mi>b</mi><mi>c</mi></mrow></msub><mo>=</mo><msub><mi>x</mi><mi>a</mi></msub><msub><mi>δ</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>x</mi><mi>b</mi></msub><msub><mi>δ</mi><mrow><mi>a</mi><mi>c</mi></mrow></msub><mo>+</mo><msub><mi>x</mi><mi>c</mi></msub><msub><mi>δ</mi><mrow><mi>a</mi><mi>b</mi></mrow></msub></mrow><annotation encoding="application/x-tex">U(x)_{abc}=x_a\delta_{bc}+x_b\delta_{ac}+x_c\delta_{ab}</annotation></semantics></math>;
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msup><mi>x</mi><mrow><mi>⊗</mi><mn>3</mn></mrow></msup><mo>,</mo><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>3</mn><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle x^{\otimes 3},U(y)\rangle=3\langle x,y\rangle</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>21</mn><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle U(x),U(y)\rangle=21\langle x,y\rangle</annotation></semantics></math>.</p>
+<p>Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>16</mn><mn>125</mn></mfrac><mo>+</mo><mfrac><mn>96</mn><mn>175</mn></mfrac><mi>t</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo>−</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>t</mi><mn>3</mn></msup><mo>−</mo><mfrac><mn>3</mn><mn>7</mn></mfrac><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f(t)=\frac{16}{125}+\frac{96}{175}t+(t^2-\frac15)+(t^3-\frac37t)</annotation></semantics></math>,
+it follows that <span class="display-equation"><span id="eq:sos"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>,</mo><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>16</mn><mn>125</mn></mfrac><msup><mi>N</mi><mn>2</mn></msup><mo>+</mo><mfrac><mn>96</mn><mn>175</mn></mfrac><mo stretchy="false" form="prefix">∥</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>x</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">∥</mo><munder><mo>∑</mo><mi>i</mi></munder><mi>Q</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo stretchy="false" form="postfix">∥</mo><mi>F</mi><mn>2</mn></msubsup><mo>+</mo><mo stretchy="false" form="prefix">∥</mo><munder><mo>∑</mo><mi>i</mi></munder><mi>T</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><msubsup><mo stretchy="false" form="postfix">∥</mo><mi>F</mi><mn>2</mn></msubsup><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ \sum_{i,j=1}^N f(\langle x_i,x_j\rangle)
+ =\frac{16}{125}N^2+\frac{96}{175}\lVert \sum_i x_i\rVert^2
+  +\lVert \sum_i Q(x_i)\rVert_F^2+\lVert \sum_i T(x_i)\rVert_F^2,</annotation></semantics></math><span
+class="eq-number">(4.7)</span></span> where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><mi>⋅</mi><msub><mo stretchy="false" form="postfix">∥</mo><mi>F</mi></msub></mrow><annotation encoding="application/x-tex">\lVert \cdot\rVert_F</annotation></semantics></math>
+denotes the Euclidean norm of the entries. The polynomial
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is nonpositive on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[-1,1/5]</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>256</mn><mi>/</mi><mn>125</mn></mrow><annotation encoding="application/x-tex">f(1)=256/125</annotation></semantics></math>.
+Thus <span class="display-equation"><span id="eq:LPbound"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>16</mn><mn>125</mn></mfrac><msup><mi>N</mi><mn>2</mn></msup><mo>≤</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>,</mo><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></munderover><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mfrac><mn>256</mn><mn>125</mn></mfrac><mi>N</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ \frac{16}{125}N^2\leq\sum_{i,j=1}^N f(\langle x_i,x_j\rangle)\leq\frac{256}{125}N,</annotation></semantics></math><span
+class="eq-number">(4.8)</span></span> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">N=0</annotation></semantics></math>,
+the conclusion is immediate; otherwise division by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">N\leq16</annotation></semantics></math>.</p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">N=16</annotation></semantics></math>,
+both inequalities in <a href="#eq:LPbound">(4.8)</a> are equalities.
+Therefore the last three terms in <a href="#eq:sos">(4.7)</a> vanish,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f(\langle x_i,x_j\rangle)=0</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≠</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i\ne j</annotation></semantics></math>.
+This gives <a href="#eq:LPequality">(4.1)</a>. If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>i</mi></msub><annotation encoding="application/x-tex">p_i</annotation></semantics></math>
+is the number of indices
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\langle x_i,x_j\rangle=1/5</annotation></semantics></math>,
+then taking the inner product of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>j</mi></msub><msub><mi>x</mi><mi>j</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum_jx_j=0</annotation></semantics></math>
+gives
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>=</mo><mn>1</mn><mo>+</mo><mfrac><msub><mi>p</mi><mi>i</mi></msub><mn>5</mn></mfrac><mo>−</mo><mfrac><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>15</mn><mo>−</mo><msub><mi>p</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>5</mn></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">0=1+\frac{p_i}{5}-\frac{3(15-p_i)}5,</annotation></semantics></math>
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">p_i=10</annotation></semantics></math>. ◻</p>
+</div>
+<p>The bound in Lemma <a href="#lem:LP">4.1</a> is attained by the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>16</mn><annotation encoding="application/x-tex">16</annotation></semantics></math>
+vectors
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><msqrt><mn>5</mn></msqrt></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ε</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>ε</mi><mn>5</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>ε</mi><mi>i</mi></msub><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><munderover><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>5</mn></munderover><msub><mi>ε</mi><mi>i</mi></msub><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac1{\sqrt5}(\varepsilon_1,\ldots,\varepsilon_5),\qquad
+ \varepsilon_i\in\{-1,1\},\qquad\prod_{i=1}^5\varepsilon_i=1.</annotation></semantics></math>
+Two distinct such sign vectors differ in two or four coordinates, so
+their inner products are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">1/5</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">-3/5</annotation></semantics></math>.
+These are the vertices of the five-dimensional demicube, rescaled to the
+unit sphere.</p>
+<div id="prop:hemi" class="proposition">
+<p><strong>Proposition 4.2</strong>. <em>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>⊂</mo><msqrt><mn>2</mn></msqrt><mspace width="0.167em"></mspace><msup><mi>𝕊</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">K\subset\sqrt2\,\mathbb S^4</annotation></semantics></math>
+be a finite kissing configuration whose polar polytope
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mi>K</mi></msub><annotation encoding="application/x-tex">P_K</annotation></semantics></math>,
+defined as in <a href="#eq:polar">(3.1)</a>, satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mi>K</mi></msub><mo>⊆</mo><mo stretchy="false" form="prefix">{</mo><mi>y</mi><mo>:</mo><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>≤</mo><mn>5</mn><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">P_K\subseteq\{y:\lVert y\rVert^2\leq5/4\}</annotation></semantics></math>.
+Suppose that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>⊂</mo><msup><mi>ℝ</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">Z\subset\mathbb R^6</annotation></semantics></math>
+satisfies <a href="#eq:kissing">(1.1)</a> and contains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>.
+Put
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mo>+</mo></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><mi>Z</mi><mo>:</mo><mi>h</mi><mo>&gt;</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>Z</mi><mo>−</mo></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><mi>Z</mi><mo>:</mo><mi>h</mi><mo>&lt;</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">Z_+=\{(y,h)\in Z:h&gt;0\},\qquad Z_-=\{(y,h)\in Z:h&lt;0\}.</annotation></semantics></math>
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>\</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Z\setminus(K\times\{0\})</annotation></semantics></math>
+has no points with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h=0</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>,</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>−</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert,\lvert Z_-\rvert\leq16</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert=16</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mo>+</mo></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>,</mo><msub><mi>h</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>:</mo><mn>1</mn><mo>≤</mo><mi>i</mi><mo>≤</mo><mn>16</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">Z_+=\{(y_i,h_i):1\leq i\leq16\}</annotation></semantics></math>,
+then <span class="display-equation"><span id="eq:hemiEquality"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><mfrac><msqrt><mn>3</mn></msqrt><mn>2</mn></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">∥</mo><msub><mi>y</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>=</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mo>,</mo><mspace width="2.0em"></mspace><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>y</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ h_i=\frac{\sqrt3}{2},\qquad\lVert y_i\rVert^2=\frac54,
+ \qquad\sum_i y_i=0,</annotation></semantics></math><span
+class="eq-number">(4.9)</span></span> and <span
+class="display-equation"><span id="eq:polarAngles"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>y</mi><mi>i</mi></msub><mo>,</mo><msub><mi>y</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">}</mo><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>≠</mo><mi>j</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \langle y_i,y_j\rangle\in\{-3/4,1/4\}\quad(i\ne j).</annotation></semantics></math><span
+class="eq-number">(4.10)</span></span> If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>−</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_-\rvert=16</annotation></semantics></math>,
+the same conclusions hold with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><mi>−</mi><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">h_i=-\sqrt3/2</annotation></semantics></math>
+in <a href="#eq:hemiEquality">(4.9)</a>.</em></p>
+</div>
+<div class="proof">
+<p><em>Proof.</em> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><mi>Z</mi><mo>\</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(y,h)\in Z\setminus(K\times\{0\})</annotation></semantics></math>.
+Its inner products with the points of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>
+are at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>∈</mo><msub><mi>P</mi><mi>K</mi></msub></mrow><annotation encoding="application/x-tex">y\in P_K</annotation></semantics></math>
+and <span class="display-equation"><span id="eq:height"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>h</mi><mn>2</mn></msup><mo>=</mo><mn>2</mn><mo>−</mo><mo stretchy="false" form="prefix">∥</mo><mi>y</mi><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>≥</mo><mfrac><mn>3</mn><mn>4</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ h^2=2-\lVert y\rVert^2\geq\frac34.</annotation></semantics></math><span
+class="eq-number">(4.11)</span></span> In particular,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">h\ne0</annotation></semantics></math>.</p>
+<p>It suffices to consider
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mo>+</mo></msub><annotation encoding="application/x-tex">Z_+</annotation></semantics></math>,
+and we may assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mo>+</mo></msub><mo>≠</mo><mi>⌀</mi></mrow><annotation encoding="application/x-tex">Z_+\ne\varnothing</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mo>+</mo></msub><annotation encoding="application/x-tex">Z_+</annotation></semantics></math>
+contains the pole
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msqrt><mn>2</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,\sqrt2)</annotation></semantics></math>,
+then by <a href="#eq:height">(4.11)</a> the inner product of the pole
+with any other point of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mo>+</mo></msub><annotation encoding="application/x-tex">Z_+</annotation></semantics></math>
+is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mn>3</mn><mi>/</mi><mn>2</mn></mrow></msqrt><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\sqrt{3/2}&gt;1</annotation></semantics></math>;
+hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert=1</annotation></semantics></math>.</p>
+<p>Otherwise, write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mo>+</mo></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>,</mo><msub><mi>h</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">Z_+=\{(y_i,h_i)\}</annotation></semantics></math>;
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y_i\ne0</annotation></semantics></math>,
+and we set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><msub><mi>y</mi><mi>i</mi></msub><mi>/</mi><mo stretchy="false" form="prefix">∥</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">∥</mo><mo>∈</mo><msup><mi>𝕊</mi><mn>4</mn></msup></mrow><annotation encoding="application/x-tex">x_i=y_i/\lVert y_i\rVert\in\mathbb S^4</annotation></semantics></math>.
+The heights satisfy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn><mo>≤</mo><msub><mi>h</mi><mi>i</mi></msub><mo>&lt;</mo><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt3/2\leq h_i&lt;\sqrt2</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≠</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i\ne j</annotation></semantics></math>,
+the condition
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>y</mi><mi>i</mi></msub><mo>,</mo><msub><mi>y</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>+</mo><msub><mi>h</mi><mi>i</mi></msub><msub><mi>h</mi><mi>j</mi></msub><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\langle y_i,y_j\rangle+h_ih_j\leq1</annotation></semantics></math>
+gives <span class="display-equation"><span id="eq:projection"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mfrac><mrow><mn>1</mn><mo>−</mo><msub><mi>h</mi><mi>i</mi></msub><msub><mi>h</mi><mi>j</mi></msub></mrow><mrow><msqrt><mrow><mn>2</mn><mo>−</mo><msubsup><mi>h</mi><mi>i</mi><mn>2</mn></msubsup></mrow></msqrt><msqrt><mrow><mn>2</mn><mo>−</mo><msubsup><mi>h</mi><mi>j</mi><mn>2</mn></msubsup></mrow></msqrt></mrow></mfrac><mo>=</mo><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mi>i</mi></msub><mo>,</mo><msub><mi>h</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \langle x_i,x_j\rangle\leq
+ \frac{1-h_ih_j}{\sqrt{2-h_i^2}\sqrt{2-h_j^2}}=g(h_i,h_j).</annotation></semantics></math><span
+class="eq-number">(4.12)</span></span> For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>,</mo><mi>k</mi><mo>∈</mo><mo stretchy="false" form="prefix">[</mo><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn><mo>,</mo><msqrt><mn>2</mn></msqrt><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">h,k\in[\sqrt3/2,\sqrt2)</annotation></semantics></math>
+we have <span class="display-equation"><span id="eq:monotone"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>g</mi></mrow><mrow><mi>∂</mi><mi>h</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>,</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>h</mi><mo>−</mo><mn>2</mn><mi>k</mi></mrow><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>−</mo><msup><mi>h</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mn>3</mn><mi>/</mi><mn>2</mn></mrow></msup><msqrt><mrow><mn>2</mn><mo>−</mo><msup><mi>k</mi><mn>2</mn></msup></mrow></msqrt></mrow></mfrac><mo>&lt;</mo><mn>0</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ \frac{\partial g}{\partial h}(h,k)
+ =\frac{h-2k}{(2-h^2)^{3/2}\sqrt{2-k^2}}&lt;0,</annotation></semantics></math><span
+class="eq-number">(4.13)</span></span> since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>&lt;</mo><msqrt><mn>2</mn></msqrt><mo>&lt;</mo><msqrt><mn>3</mn></msqrt><mo>≤</mo><mn>2</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">h&lt;\sqrt2&lt;\sqrt3\leq2k</annotation></semantics></math>.
+By symmetry,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+is strictly decreasing in each argument. Therefore <span
+class="display-equation"><span id="eq:maxprojection"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>≤</mo><mi>g</mi><mrow><mo stretchy="true" form="prefix">(</mo><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn><mo>,</mo><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \langle x_i,x_j\rangle\leq g(\sqrt3/2,\sqrt3/2)=\frac15.</annotation></semantics></math><span
+class="eq-number">(4.14)</span></span> In particular, the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math>
+are distinct, and Lemma <a href="#lem:LP">4.1</a> gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert\leq16</annotation></semantics></math>.</p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert=16</annotation></semantics></math>,
+then by Lemma <a href="#lem:LP">4.1</a> each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math>
+has some
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><mi>j</mi></msub><annotation encoding="application/x-tex">x_j</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">\langle x_i,x_j\rangle=1/5</annotation></semantics></math>.
+For such a pair, <a href="#eq:maxprojection">(4.14)</a> is an equality,
+and the strict monotonicity of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+forces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>=</mo><msub><mi>h</mi><mi>j</mi></msub><mo>=</mo><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">h_i=h_j=\sqrt3/2</annotation></semantics></math>.
+Thus all heights equal
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\sqrt3/2</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><msub><mi>y</mi><mi>i</mi></msub><msup><mo stretchy="false" form="postfix">∥</mo><mn>2</mn></msup><mo>=</mo><mn>2</mn><mo>−</mo><msubsup><mi>h</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><mn>5</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">\lVert y_i\rVert^2=2-h_i^2=5/4</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>=</mo><mfrac><msqrt><mn>5</mn></msqrt><mn>2</mn></mfrac><msub><mi>x</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">y_i=\frac{\sqrt5}{2}x_i</annotation></semantics></math>, <a
+href="#eq:LPequality">(4.1)</a> gives <a
+href="#eq:hemiEquality">(4.9)</a> and <a
+href="#eq:polarAngles">(4.10)</a>. ◻</p>
+</div>
+<h2 id="sec:exclude">5. Excluding the equality case</h2>
+<p>It remains to show that the equality case of Proposition <a
+href="#prop:hemi">4.2</a> cannot occur for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>.
+Recall that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><annotation encoding="application/x-tex">H_K^-</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup><annotation encoding="application/x-tex">H_K^+</annotation></semantics></math>
+are distinguished by the sign of the coordinate sum
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s(y)</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>5</mn></msup><annotation encoding="application/x-tex">\mathbb R^5</annotation></semantics></math>;
+this should not be confused with the sign of the height
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>.</p>
+<div id="lem:cross" class="lemma">
+<p><strong>Lemma 5.1</strong>. <em>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>Q</mi><mn>5</mn></msub><mo>,</mo><msub><mi>R</mi><mn>5</mn></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\in\{Q_5,R_5\}</annotation></semantics></math>.
+A pair
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><mo>×</mo><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup></mrow><annotation encoding="application/x-tex">(a,b)\in H_K^-\times H_K^+</annotation></semantics></math>
+satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">⟩</mo><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>4</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\langle a,b\rangle\in\{-3/4,1/4\}</annotation></semantics></math>
+if and only if it is one of the pairs <span
+class="display-equation"><span id="eq:crossPairs"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>⌀</mi></msub><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mrow><mo stretchy="false" form="prefix">{</mo><mi>i</mi><mo stretchy="false" form="postfix">}</mo></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="1.0em"></mspace><mtext mathvariant="normal">or</mtext><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mrow><mo stretchy="false" form="prefix">{</mo><mi>i</mi><mo stretchy="false" form="postfix">}</mo></mrow></msub><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>⌀</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>i</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>5</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ (v_\varnothing,\rho(v_{\{i\}}))\quad\text{or}\quad
+ (v_{\{i\}},\rho(v_\varnothing))\qquad(i\in[5]).</annotation></semantics></math><span
+class="eq-number">(5.1)</span></span> For all these pairs,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">\langle a,b\rangle=-3/4</annotation></semantics></math>.</em></p>
+</div>
+<div class="proof">
+<p><em>Proof.</em> First let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><msub><mi>v</mi><mi>S</mi></msub></mrow><annotation encoding="application/x-tex">a=v_S</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>T</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">b=\rho(v_T)</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>S</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">p=\lvert S\rvert\leq2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>T</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">q=\lvert T\rvert\leq2</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>S</mi><mo>∩</mo><mi>T</mi><mo stretchy="false" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">j=\lvert S\cap T\rvert</annotation></semantics></math>.
+By <a href="#eq:reflection">(2.1)</a> and <a href="#eq:vS">(3.2)</a>,
+<span class="display-equation"><span id="eq:crossCubic"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>v</mi><mi>S</mi></msub><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>T</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mi>j</mi><mo>+</mo><mfrac><mrow><mi>p</mi><mo>+</mo><mi>q</mi></mrow><mn>2</mn></mfrac><mo>−</mo><mfrac><mn>2</mn><mn>5</mn></mfrac><mi>p</mi><mi>q</mi><mo>−</mo><mfrac><mn>5</mn><mn>4</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \langle v_S,\rho(v_T)\rangle=j+\frac{p+q}2-\frac25pq-\frac54.</annotation></semantics></math><span
+class="eq-number">(5.2)</span></span> This equals
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">1/4</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-3/4</annotation></semantics></math>
+if and only if
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mi>j</mi><mo>+</mo><mn>10</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo>+</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>8</mn><mi>p</mi><mi>q</mi><mo>=</mo><mn>30</mn><mspace width="1.0em"></mspace><mtext mathvariant="normal">or</mtext><mspace width="1.0em"></mspace><mn>10</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">20j+10(p+q)-8pq=30\quad\text{or}\quad10,</annotation></semantics></math>
+respectively. Reduction modulo
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>∣</mo><mi>p</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">5\mid pq</annotation></semantics></math>.
+As
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>p</mi><mo>,</mo><mi>q</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">0\leq p,q\leq2</annotation></semantics></math>,
+this forces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>q</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">pq=0</annotation></semantics></math>,
+and hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">j=0</annotation></semantics></math>.
+Since then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>+</mo><mi>q</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">p+q\leq2</annotation></semantics></math>,
+only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>+</mo><mi>q</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p+q=1</annotation></semantics></math>
+is possible, which gives <a href="#eq:crossPairs">(5.1)</a> with inner
+product
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-3/4</annotation></semantics></math>.</p>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>
+we must also consider the points
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>i</mi></msub><annotation encoding="application/x-tex">u_i</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">i\in[4]</annotation></semantics></math>.
+For every point
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>v</mi><mi>T</mi></msub><annotation encoding="application/x-tex">v_T</annotation></semantics></math>
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><msub><mi>R</mi><mn>5</mn></msub><mo>−</mo></msubsup><annotation encoding="application/x-tex">H_{R_5}^-</annotation></semantics></math>,
+<span class="display-equation"><span id="eq:crossMixed"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>u</mi><mi>i</mi></msub><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>T</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mn>4</mn></mfrac><mo>−</mo><msub><mn>𝟏</mn><mrow><mi>i</mi><mo>∈</mo><mi>T</mi></mrow></msub><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mn>𝟏</mn><mrow><mn>5</mn><mo>∈</mo><mi>T</mi></mrow></msub><mo>+</mo><mfrac><mrow><mo stretchy="false" form="prefix">|</mo><mi>T</mi><mo stretchy="false" form="postfix">|</mo></mrow><mn>5</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">
+ \langle u_i,\rho(v_T)\rangle=-\frac14-\mathbf 1_{i\in T}
+     +\frac12\mathbf 1_{5\in T}+\frac{\lvert T\rvert}5.</annotation></semantics></math><span
+class="eq-number">(5.3)</span></span> For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>⌀</mi></mrow><annotation encoding="application/x-tex">T=\varnothing</annotation></semantics></math>
+this is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-1/4</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>T</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\lvert T\rvert=1</annotation></semantics></math>,
+the possible values are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mi>/</mi><mn>20</mn></mrow><annotation encoding="application/x-tex">9/20</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>21</mn><mi>/</mi><mn>20</mn></mrow><annotation encoding="application/x-tex">-21/20</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>20</mn></mrow><annotation encoding="application/x-tex">-1/20</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>T</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\lvert T\rvert=2</annotation></semantics></math>,
+we have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>⊆</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>4</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">T\subseteq[4]</annotation></semantics></math>,
+and the possible values are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>20</mn></mrow><annotation encoding="application/x-tex">3/20</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>17</mn><mi>/</mi><mn>20</mn></mrow><annotation encoding="application/x-tex">-17/20</annotation></semantics></math>.
+None of these values is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">1/4</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-3/4</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>
+is self-adjoint, this also covers the pairs
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>T</mi></msub><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(v_T,\rho(u_i))</annotation></semantics></math>.
+Finally, <span class="display-equation"><span id="eq:crossExtra"
+class="eq-anchor"></span><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msub><mi>u</mi><mi>i</mi></msub><mo>,</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><msub><mi>δ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>+</mo><mfrac><mn>3</mn><mn>20</mn></mfrac><mo>,</mo></mrow><annotation encoding="application/x-tex">
+ \langle u_i,\rho(u_j)\rangle=\delta_{ij}+\frac3{20},</annotation></semantics></math><span
+class="eq-number">(5.4)</span></span> which is never
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">1/4</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">-3/4</annotation></semantics></math>. ◻</p>
+</div>
+<div class="proof">
+<p><em>Proof of Theorem <a href="#thm:main">1.1</a>.</em> By
+Propositions <a href="#prop:polar">3.1</a> and <a
+href="#prop:hemi">4.2</a>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+has no points on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ℝ</mi><mn>5</mn></msup><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\mathbb R^5\times\{0\}</annotation></semantics></math>
+other than those of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>±</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_\pm\rvert\leq16</annotation></semantics></math>.
+Suppose that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert=16</annotation></semantics></math>.
+Then the projections
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>y</mi><mn>16</mn></msub></mrow><annotation encoding="application/x-tex">y_1,\ldots,y_{16}</annotation></semantics></math>
+lie in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><mo>∪</mo><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup></mrow><annotation encoding="application/x-tex">H_K^-\cup H_K^+</annotation></semantics></math>
+and satisfy <a href="#eq:hemiEquality">(4.9)</a> and <a
+href="#eq:polarAngles">(4.10)</a>. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>y</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>y</mi><mn>16</mn></msub><mo stretchy="false" form="postfix">}</mo><mo>∩</mo><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup></mrow><annotation encoding="application/x-tex">A=\{y_1,\ldots,y_{16}\}\cap H_K^-</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>y</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>y</mi><mn>16</mn></msub><mo stretchy="false" form="postfix">}</mo><mo>∩</mo><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup></mrow><annotation encoding="application/x-tex">C=\{y_1,\ldots,y_{16}\}\cap H_K^+</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+is negative on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><annotation encoding="application/x-tex">H_K^-</annotation></semantics></math>
+and positive on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>+</mo></msubsup><annotation encoding="application/x-tex">H_K^+</annotation></semantics></math>,
+while
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mi>i</mi></msub><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sum_i s(y_i)=0</annotation></semantics></math>
+by <a href="#eq:hemiEquality">(4.9)</a>, both
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+are nonempty. By <a href="#eq:polarAngles">(4.10)</a> and Lemma <a
+href="#lem:cross">5.1</a>, every pair
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∈</mo><mi>A</mi><mo>×</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">(a,c)\in A\times C</annotation></semantics></math>
+is one of the pairs <a href="#eq:crossPairs">(5.1)</a>.</p>
+<p>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>⌀</mi></msub><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">v_\varnothing\in A</annotation></semantics></math>,
+then every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>∈</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">c\in C</annotation></semantics></math>
+is of the form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mrow><mo stretchy="false" form="prefix">{</mo><mi>i</mi><mo stretchy="false" form="postfix">}</mo></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho(v_{\{i\}})</annotation></semantics></math>.
+The only point of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>−</mo></msubsup><annotation encoding="application/x-tex">H_K^-</annotation></semantics></math>
+that forms a pair <a href="#eq:crossPairs">(5.1)</a> with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mrow><mo stretchy="false" form="prefix">{</mo><mi>i</mi><mo stretchy="false" form="postfix">}</mo></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\rho(v_{\{i\}})</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>v</mi><mi>⌀</mi></msub><annotation encoding="application/x-tex">v_\varnothing</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>⌀</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">A=\{v_\varnothing\}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>C</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\lvert C\rvert\leq5</annotation></semantics></math>.
+If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mi>⌀</mi></msub><mo>∉</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">v_\varnothing\notin A</annotation></semantics></math>,
+then every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>∈</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">a\in A</annotation></semantics></math>
+is of the form
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>v</mi><mrow><mo stretchy="false" form="prefix">{</mo><mi>i</mi><mo stretchy="false" form="postfix">}</mo></mrow></msub><annotation encoding="application/x-tex">v_{\{i\}}</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>ρ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>v</mi><mi>⌀</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">C=\{\rho(v_\varnothing)\}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>A</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\lvert A\rvert\leq5</annotation></semantics></math>.
+In both cases
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>A</mi><mo stretchy="false" form="postfix">|</mo><mo>+</mo><mo stretchy="false" form="prefix">|</mo><mi>C</mi><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">16=\lvert A\rvert+\lvert C\rvert\leq6</annotation></semantics></math>,
+a contradiction.</p>
+<p>Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">\lvert Z_+\rvert\leq15</annotation></semantics></math>.
+Applying this to the image of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+under the reflection
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>↦</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>−</mi><mi>h</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(y,h)\mapsto(y,-h)</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>−</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">\lvert Z_-\rvert\leq15</annotation></semantics></math>.
+Therefore
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>Z</mi><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>40</mn><mo>+</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>+</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mo>−</mo></msub><mo stretchy="false" form="postfix">|</mo><mo>≤</mo><mn>40</mn><mo>+</mo><mn>15</mn><mo>+</mo><mn>15</mn><mo>=</mo><mn>70</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\lvert Z\rvert=40+\lvert Z_+\rvert+\lvert Z_-\rvert\leq40+15+15=70.</annotation></semantics></math> ◻</p>
+</div>
+<h2 id="sec:stability">6. A stability consequence</h2>
+<p>A compactness argument turns Theorem <a href="#thm:main">1.1</a> into
+a statement about configurations that contain approximate copies of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>.</p>
+<div id="cor:stability" class="corollary">
+<p><strong>Corollary 6.1</strong>. <em>There exists
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon&gt;0</annotation></semantics></math>
+with the following property. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>Q</mi><mn>5</mn></msub><mo>,</mo><msub><mi>R</mi><mn>5</mn></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\in\{Q_5,R_5\}</annotation></semantics></math>,
+and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>
+be an orthogonal transformation of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>.
+Then no kissing configuration
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>⊂</mo><msup><mi>ℝ</mi><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">Z\subset\mathbb R^6</annotation></semantics></math>
+with at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>71</mn><annotation encoding="application/x-tex">71</annotation></semantics></math>
+points contains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math>
+distinct points
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>z</mi><mi>k</mi></msub><annotation encoding="application/x-tex">z_k</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">k\in K</annotation></semantics></math>,
+such that
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><msub><mi>z</mi><mi>k</mi></msub><mo>−</mo><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">∥</mo><mo>&lt;</mo><mi>ε</mi><mspace width="2.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>∈</mo><mi>K</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\lVert z_k-U(k,0)\rVert&lt;\varepsilon\qquad(k\in K).</annotation></semantics></math></em></p>
+</div>
+<div class="proof">
+<p><em>Proof.</em> Suppose not. Then there are kissing configurations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>n</mi></msub><annotation encoding="application/x-tex">Z_n</annotation></semantics></math>
+containing points
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>z</mi><mi>k</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></msubsup><annotation encoding="application/x-tex">z_k^{(n)}</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">∥</mo><msubsup><mi>z</mi><mi>k</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></msubsup><mo>−</mo><msub><mi>U</mi><mi>n</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">∥</mo><mo>&lt;</mo><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\lVert z_k^{(n)}-U_n(k,0)\rVert&lt;1/n</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><msub><mi>K</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">k\in K_n</annotation></semantics></math>.
+Passing to a subsequence, we may assume that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>n</mi></msub><mo>=</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">K_n=K</annotation></semantics></math>
+is fixed; replacing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>n</mi></msub><annotation encoding="application/x-tex">Z_n</annotation></semantics></math>
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>U</mi><mi>n</mi><mrow><mi>−</mi><mn>1</mn></mrow></msubsup><msub><mi>Z</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">U_n^{-1}Z_n</annotation></semantics></math>,
+we may assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>U</mi><mi>n</mi></msub><mo>=</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">U_n=I</annotation></semantics></math>;
+and discarding only points outside the prescribed set of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>40</mn><annotation encoding="application/x-tex">40</annotation></semantics></math>,
+we may assume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>Z</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">|</mo><mo>=</mo><mn>71</mn></mrow><annotation encoding="application/x-tex">\lvert Z_n\rvert=71</annotation></semantics></math>.
+Label the remaining
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>31</mn><annotation encoding="application/x-tex">31</annotation></semantics></math>
+points of each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Z</mi><mi>n</mi></msub><annotation encoding="application/x-tex">Z_n</annotation></semantics></math>
+arbitrarily. By compactness of the product of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>71</mn><annotation encoding="application/x-tex">71</annotation></semantics></math>
+copies of the sphere
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt><mspace width="0.167em"></mspace><msup><mi>𝕊</mi><mn>5</mn></msup></mrow><annotation encoding="application/x-tex">\sqrt2\,\mathbb S^5</annotation></semantics></math>,
+a subsequence of these labeled configurations converges. The
+conditions <a href="#eq:kissing">(1.1)</a> are closed, so the limit
+points again satisfy them; in particular, they are pairwise at distance
+at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt2</annotation></semantics></math>
+and hence distinct. The limit is therefore a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>71</mn><annotation encoding="application/x-tex">71</annotation></semantics></math>-point
+kissing configuration containing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K\times\{0\}</annotation></semantics></math>,
+which contradicts Theorem <a href="#thm:main">1.1</a>. ◻</p>
+</div>
+<div id="rem:attainment" class="remark">
+<p><em>Remark 6.2</em>. The proof of Corollary <a
+href="#cor:stability">6.1</a> gives no explicit value of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>.
+We do not know the largest size of a kissing configuration in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>
+containing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>;
+in particular, we do not know whether the bound
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>70</mn><annotation encoding="application/x-tex">70</annotation></semantics></math>
+in Theorem <a href="#thm:main">1.1</a> is attained.</p>
+</div>
+<h3 class="unnumbered" id="computer-verification">Computer
+verification</h3>
+<p>The accompanying exact-arithmetic Python script
+<code>verify.py</code>, supplied as ancillary material, checks the
+identity <a href="#eq:certificate">(3.10)</a>, the coordinates of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>Q</mi><mn>5</mn></msub><annotation encoding="application/x-tex">Q_5</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>5</mn></msub><annotation encoding="application/x-tex">R_5</annotation></semantics></math>,
+the sets
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>H</mi><mi>K</mi><mo>±</mo></msubsup><annotation encoding="application/x-tex">H_K^\pm</annotation></semantics></math>,
+and the inner products <a href="#eq:crossCubic">(5.2)</a>–<a
+href="#eq:crossExtra">(5.4)</a>. As a consistency check, it also treats
+the two known
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>72</mn><annotation encoding="application/x-tex">72</annotation></semantics></math>-point
+kissing configurations in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ℝ</mi><mn>6</mn></msup><annotation encoding="application/x-tex">\mathbb R^6</annotation></semantics></math>
+with a
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>D</mi><mn>5</mn></msub><annotation encoding="application/x-tex">D_5</annotation></semantics></math>
+cross section, namely the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mn>6</mn></msub><annotation encoding="application/x-tex">E_6</annotation></semantics></math>
+root system and the configuration of Leech <span class="citation"><a
+href="#ref-5">[5]</a></span>. The proof does not depend on these
+computations.</p>
+<h3 class="unnumbered" id="acknowledgments">Acknowledgments</h3>
+<p>During the preparation of this manuscript, the authors used an AI
+language model for assistance with the mathematical analysis, the
+verification script, the literature search, language editing, and
+typesetting. The authors take full responsibility for the content of the
+paper.</p>
+<h2 id="references">References</h2>
+<div id="ref-1" class="reference">
+<p>[1] H. Cohn and A. Kumar, <em>Universally optimal distribution of
+points on spheres</em>, J. Amer. Math. Soc. <strong>20</strong> (2007),
+no. 1, 99–148, <a
+href="https://doi.org/10.1090/S0894-0347-06-00546-7">doi:10.1090/S0894-0347-06-00546-7</a>,
+<a href="https://arxiv.org/abs/math/0607446">arXiv:math/0607446</a>.</p>
+</div>
+<div id="ref-2" class="reference">
+<p>[2] H. Cohn and I. Rajagopal, <em>Variations on five-dimensional
+sphere packings</em>, Discrete Comput. Geom. <strong>76</strong> (2026),
+no. 3, 1660–1678, <a
+href="https://doi.org/10.1007/s00454-026-00841-x">doi:10.1007/s00454-026-00841-x</a>,
+<a href="https://arxiv.org/abs/2412.00937">arXiv:2412.00937</a>.</p>
+</div>
+<div id="ref-3" class="reference">
+<p>[3] P. Delsarte, J. M. Goethals, and J. J. Seidel, <em>Spherical
+codes and designs</em>, Geom. Dedicata <strong>6</strong> (1977), no. 3,
+363–388, <a
+href="https://doi.org/10.1007/BF03187604">doi:10.1007/BF03187604</a>.</p>
+</div>
+<div id="ref-4" class="reference">
+<p>[4] J. Leech, <em>Five dimensional non-lattice sphere packings</em>,
+Canad. Math. Bull. <strong>10</strong> (1967), 387–393, <a
+href="https://doi.org/10.4153/CMB-1967-037-5">doi:10.4153/CMB-1967-037-5</a>.</p>
+</div>
+<div id="ref-5" class="reference">
+<p>[5] J. Leech, <em>Six and seven dimensional non-lattice sphere
+packings</em>, Canad. Math. Bull. <strong>12</strong> (1969), 151–155,
+<a
+href="https://doi.org/10.4153/CMB-1969-014-1">doi:10.4153/CMB-1969-014-1</a>.</p>
+</div>
+<div id="ref-6" class="reference">
+<p>[6] F. Szöllősi, <em>A note on five dimensional kissing
+arrangements</em>, Math. Res. Lett. <strong>30</strong> (2023), no. 5,
+1609–1615, <a
+href="https://doi.org/10.4310/MRL.2023.v30.n5.a13">doi:10.4310/MRL.2023.v30.n5.a13</a>,
+<a href="https://arxiv.org/abs/2301.08272">arXiv:2301.08272</a>.</p>
+</div>
+</article></main>
+<footer class="foot"><div class="wrap"><span><a href="../index.html">Repository overview</a> · <a href="Conj31.pdf">Reference PDF</a></span><span>Timofei Iuzhakov · Dmitry Vetrov</span></div></footer></body></html>

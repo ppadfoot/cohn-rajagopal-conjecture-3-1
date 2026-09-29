@@ -1,0 +1,30 @@
+{
+  "record_type": "release-contents",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "title": "Six-dimensional extensions of the Q5 and R5 kissing configurations",
+  "authors": [
+    "Timofei Iuzhakov",
+    "Dmitry Vetrov"
+  ],
+  "manuscript_date": "2026-09-29",
+  "manuscript": {
+    "path": "paper/Conj31.pdf",
+    "sha256": "ffa89103427a126535e5ec4419efba3aed960242adc44c6bca613e0475d4b6c8",
+    "bytes": 468614,
+    "pages": 9
+  },
+  "conjecture": {
+    "authors": [
+      "Henry Cohn",
+      "Isaac Rajagopal"
+    ],
+    "number": "3.1",
+    "source_arxiv": "2412.00937",
+    "source_doi": "10.1007/s00454-026-00841-x"
+  },
+  "claim": "Any six-dimensional kissing configuration containing an isometric copy of Q5 or R5 has at most 70 points.",
+  "status": "Manuscript and supplementary verification; not a peer-reviewed publication.",
+  "arxiv_id": null,
+  "timestamp_policy": "The manuscript date is not the public release date. Consult GitHub published_at for the public release time; no public timestamp is asserted by this preparation file."
+}
