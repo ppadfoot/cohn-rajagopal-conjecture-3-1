@@ -1,5 +1,7 @@
 # A proof of Cohn and Rajagopal's Conjecture 3.1
 
+Contact email: <yuzhakovtimofei@gmail.com>
+
 ## Six-dimensional extensions of the Q5 and R5 kissing configurations
 
 **Timofei Iuzhakov and Dmitry Vetrov**  
